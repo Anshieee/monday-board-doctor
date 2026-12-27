@@ -1,0 +1,13 @@
+Item ID,Name,Group,Person,Status,Priority,Date,Timeline,Creation Log,Last Updated,Completion Date,Numbers
+3001,Refresh help center,This week,Ana Ruiz,Working on it,Medium,2027-01-15,,2026-08-01,2026-11-01,,800
+3002,Triage support inbox,This week,,Working on it,Medium,2027-01-05,,2026-12-10,2026-12-23,,100
+3003,Plan team offsite,This week,Sara Kim,Working on it,Medium,,,2026-12-10,2026-12-23,,3000
+3004,Write launch post,This week,Sara Kim,Working on it,,2027-01-10,,2026-12-08,2026-12-23,,400
+3005,Write launch post,This week,Tom Reed,Working on it,Medium,2027-01-11,,2026-12-09,2026-12-23,,400
+3006,Unblock payment vendor,This week,Tom Reed,Stuck,Medium,2027-01-08,,2026-12-10,2026-12-23,,1100
+3007,Close vendor account,Done,Maya Chen,Done,Medium,2027-02-01,,2026-12-01,2026-12-20,2026-12-20,0
+3008,Draft hiring plan,Done,Ana Ruiz,done,Medium,2026-12-20,,2026-12-01,2026-12-18,,
+3009,Patch payment webhook,This week,Tom Reed,Working on it,Critical,2027-01-02,,2026-12-01,2026-12-10,,900
+3010,Check analytics tags,,Maya Chen,Working on it,whenever,2027-01-13,,2026-12-10,2026-12-23,,350
+3011,Refresh pricing page,This week,Ana Ruiz,Working on it,High,2027-01-07,2026-12-01 - 2027-01-08,2026-12-01,2026-12-23,,-250
+3012,Review support macros,This week,Sara Kim,,High,2027-01-16,,,2026-12-23,,400

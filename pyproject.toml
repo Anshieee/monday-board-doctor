@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "monday-board-doctor"
+version = "1.0.0"
+description = "Offline auditor for a monday.com board CSV export: overdue, unassigned, stuck, stale and very old open items, duplicate item ids and names, status label case variants and near-duplicates, WIP-heavy owners and groups, group and status contradictions"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+
+[project.scripts]
+monday-board-doctor = "monday_board_doctor:main_entry"
+
+[tool.setuptools]
+py-modules = ["monday_board_doctor"]

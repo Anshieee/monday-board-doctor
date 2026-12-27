@@ -1,0 +1,34 @@
+Item ID,Name,Group,Person,Status,Priority,Date,Timeline,Creation Log,Last Updated,Completion Date,Numbers
+1001,Build homepage,This week,Ana Ruiz,Working on it,High,2026-12-10,2026-12-01 - 2026-12-10,2026-12-01,2026-12-22,,4000
+1001,Copy of homepage item,This week,Ana Ruiz,Working on it,Medium,2027-01-10,,2026-12-02,2026-12-22,,500
+1002,Fix checkout bug,This week,Ana Ruiz,Working on it,Critical,2026-12-05,2026-11-25 - 2026-12-05,2026-11-25,2026-12-10,,1200
+1003,Migrate product data,This week,Ana Ruiz,Stuck,Medium,2026-11-20,2026-11-01 - 2026-11-20,2026-11-01,2026-11-15,,9000
+1004,Redesign footer,This week,Ana Ruiz,Working on it,Medium,2026-10-01,,2026-09-01,2026-12-22,,2000
+1005,Write help articles,This week,Sara Kim,Working on it,Medium,2026-12-12,,2026-12-01,2026-12-22,,800
+1006,Import customer list,This week,Sara Kim,Working on it,Medium,2026-12-08,,2026-12-01,2026-12-22,,600
+1007,Plan launch webinar,This week,,,,,,2026-12-10,2026-12-22,,
+1008,,This week,Tom Reed,Working on it,Medium,2027-01-10,,2026-12-10,2026-12-22,,300
+,File expense report,This week,Sara Kim,Working on it,Medium,2027-01-10,,2026-12-10,2026-12-22,,150
+1010,Audit SEO titles,This week,Maya Chen,Working on it,Medium,not-a-date,,2026-12-10,2026-12-22,,700
+1011,Prepare board deck,This week,Maya Chen,Working on it,Medium,2027-01-15,,2027-01-05,2027-01-06,,1000
+1012,Renew SSL certificate,This week,Tom Reed,Working on it,Medium,2027-01-10,2027-01-20 - 2027-01-10,2026-12-10,2026-12-22,,250
+1013,Update onboarding guide,This week,Sara Kim,Working on it,Medium,2027-01-12,,2026-12-15,2026-12-10,,450
+1014,Close vendor account,Done,Maya Chen,Done,Medium,2027-02-01,,2026-12-01,2026-12-20,2026-12-20,0
+1015,Draft hiring plan,Done,Ana Ruiz,Done,Medium,2026-12-20,,2026-12-01,2026-12-18,,
+1016,Launch beta program,This week,Tom Reed,Working on it,Medium,2027-01-18,,2026-12-10,2026-12-22,2026-12-20,5000
+1017,Fix login redirect,This week,Ana Ruiz,Working on it,Medium,2027-01-10,,2026-12-10,2026-12-22,,100
+1018,Fix login redirect,This week,Sara Kim,Working on it,HIGH,2027-01-11,,2026-12-11,2026-12-24,,100
+1019,Check analytics tags,,Maya Chen,Working on it,whenever,2027-01-13,,2026-12-10,2026-12-22,,350
+1020,Reconcile invoices,This week,Maya Chen,Working on it,Medium,2027-01-14,,,2026-12-22,,soon
+1021,Refresh pricing page,This week,Ana Ruiz,Working on it,High,2027-01-07,2026-12-01 - 2027-01-08,2026-12-01,2026-12-12,,-250
+1022,Archive old campaigns,In progress,Sara Kim,Done,Medium,2026-12-20,2026-12-10 - 2026-12-20,2026-12-05,2026-12-18,2026-12-08,0
+1023,Backfill order data,Done,Tom Reed,Done,Medium,2026-12-01,,2026-12-10,2026-12-12,2026-12-05,900
+1024,Plan team offsite,This week,Maya Chen,Working on it,Medium,2026-12-01,,2026-12-10,2026-12-22,,3000
+1025,Ship release notes,Done,Ana Ruiz,Working on it,Medium,2027-01-09,,2026-12-10,2026-12-22,,200
+1026,Polish onboarding screen,This week,Sara Kim,done,Medium,2026-12-18,,2026-12-05,2026-12-18,2026-12-18,650
+1027,Review support macros,This week,Ana Ruiz,Working on-it,Medium,2027-01-16,,2026-12-15,2026-12-23,,400
+1028,Unblock payment vendor,This week,Tom Reed,Blocked,Medium,2027-01-08,,2026-12-10,2026-12-22,,1100
+Later
+1030,Book venue tour,,Sara Kim,Working on it,Medium,2027-01-20,,2026-12-16,2026-12-23,,750
+1031,Order swag,,Tom Reed,Working on it,Medium,2027-01-21,,2026-12-16,2026-12-23,,520
+1032,Broken row,Working on it
